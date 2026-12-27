@@ -1,0 +1,18 @@
+{
+  "seeds": [42, 123, 2024],
+  "note": "Mean and sample standard deviation copied from the Colab summary.json files.",
+  "wisdm": {
+    "cnn": {"accuracy_mean": 0.8370, "accuracy_std": 0.0385, "macro_f1_mean": 0.7768, "macro_f1_std": 0.0413},
+    "lstm": {"accuracy_mean": 0.8547, "accuracy_std": 0.0143, "macro_f1_mean": 0.7611, "macro_f1_std": 0.0165},
+    "deepconvlstm": {"accuracy_mean": 0.8595, "accuracy_std": 0.0091, "macro_f1_mean": 0.7840, "macro_f1_std": 0.0159},
+    "deepconvlstm_attention": {"accuracy_mean": 0.8537, "accuracy_std": 0.0272, "macro_f1_mean": 0.7731, "macro_f1_std": 0.0280},
+    "transformer": {"accuracy_mean": 0.7578, "accuracy_std": 0.0328, "macro_f1_mean": 0.7040, "macro_f1_std": 0.0124}
+  },
+  "pamap2": {
+    "cnn": {"accuracy_mean": 0.8162, "accuracy_std": 0.0132, "macro_f1_mean": 0.8234, "macro_f1_std": 0.0160},
+    "lstm": {"accuracy_mean": 0.6075, "accuracy_std": 0.1302, "macro_f1_mean": 0.6171, "macro_f1_std": 0.1432},
+    "deepconvlstm": {"accuracy_mean": 0.6086, "accuracy_std": 0.1297, "macro_f1_mean": 0.5839, "macro_f1_std": 0.1812},
+    "deepconvlstm_attention": {"accuracy_mean": 0.7673, "accuracy_std": 0.0165, "macro_f1_mean": 0.7607, "macro_f1_std": 0.0116},
+    "transformer": {"accuracy_mean": 0.7922, "accuracy_std": 0.0243, "macro_f1_mean": 0.7950, "macro_f1_std": 0.0310}
+  }
+}

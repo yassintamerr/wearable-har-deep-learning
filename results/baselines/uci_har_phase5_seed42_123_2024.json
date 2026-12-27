@@ -1,0 +1,37 @@
+{
+  "dataset": "uci_har",
+  "seeds": [42, 123, 2024],
+  "note": "Mean and sample standard deviation copied from the Colab summary.json files.",
+  "models": {
+    "cnn": {
+      "accuracy_mean": 0.9234,
+      "accuracy_std": 0.0062,
+      "macro_f1_mean": 0.9243,
+      "macro_f1_std": 0.0062
+    },
+    "lstm": {
+      "accuracy_mean": 0.9034,
+      "accuracy_std": 0.0144,
+      "macro_f1_mean": 0.9034,
+      "macro_f1_std": 0.0152
+    },
+    "deepconvlstm": {
+      "accuracy_mean": 0.8897,
+      "accuracy_std": 0.0114,
+      "macro_f1_mean": 0.8881,
+      "macro_f1_std": 0.0135
+    },
+    "deepconvlstm_attention": {
+      "accuracy_mean": 0.9004,
+      "accuracy_std": 0.0150,
+      "macro_f1_mean": 0.9003,
+      "macro_f1_std": 0.0153
+    },
+    "transformer": {
+      "accuracy_mean": 0.8980,
+      "accuracy_std": 0.0142,
+      "macro_f1_mean": 0.8975,
+      "macro_f1_std": 0.0150
+    }
+  }
+}

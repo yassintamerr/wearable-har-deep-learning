@@ -1,0 +1,29 @@
+{
+  "seeds": [42, 123, 2024],
+  "note": "Rounded means and sample standard deviations reported from Colab summaries.",
+  "uci_har": {
+    "proposed_base": [0.9300, 0.0049, 0.9306, 0.0051],
+    "proposed_multiscale": [0.9291, 0.0061, 0.9299, 0.0057],
+    "proposed_se": [0.9213, 0.0076, 0.9211, 0.0086],
+    "proposed_temporal_attention": [0.9276, 0.0041, 0.9284, 0.0039],
+    "proposed_augmentation": [0.9248, 0.0072, 0.9257, 0.0076],
+    "proposed_full": [0.9217, 0.0063, 0.9222, 0.0061]
+  },
+  "wisdm": {
+    "proposed_base": [0.8652, 0.0051, 0.7793, 0.0308],
+    "proposed_multiscale": [0.8758, 0.0108, 0.8106, 0.0173],
+    "proposed_se": [0.8608, 0.0202, 0.7846, 0.0102],
+    "proposed_temporal_attention": [0.8648, 0.0151, 0.7777, 0.0373],
+    "proposed_augmentation": [0.8656, 0.0032, 0.7690, 0.0033],
+    "proposed_full": [0.8725, 0.0227, 0.7807, 0.0394]
+  },
+  "pamap2": {
+    "proposed_base": [0.8093, 0.0044, 0.8155, 0.0027],
+    "proposed_multiscale": [0.8066, 0.0134, 0.8144, 0.0193],
+    "proposed_se": [0.8104, 0.0081, 0.8176, 0.0110],
+    "proposed_temporal_attention": [0.7965, 0.0125, 0.8032, 0.0147],
+    "proposed_augmentation": [0.8046, 0.0126, 0.8108, 0.0159],
+    "proposed_full": [0.8037, 0.0080, 0.8040, 0.0093]
+  },
+  "value_order": ["accuracy_mean", "accuracy_std", "macro_f1_mean", "macro_f1_std"]
+}

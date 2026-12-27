@@ -1,0 +1,24 @@
+{
+  "dataset": "uci_har",
+  "seed": 42,
+  "evaluation": "test",
+  "note": "Single-seed scores copied from the Colab summary.json files. Standard deviations are not available from one seed.",
+  "models": {
+    "lstm": {
+      "accuracy": 0.9077,
+      "macro_f1": 0.9092
+    },
+    "deepconvlstm": {
+      "accuracy": 0.8996,
+      "macro_f1": 0.8991
+    },
+    "deepconvlstm_attention": {
+      "accuracy": 0.9175,
+      "macro_f1": 0.9179
+    },
+    "transformer": {
+      "accuracy": 0.9111,
+      "macro_f1": 0.9116
+    }
+  }
+}

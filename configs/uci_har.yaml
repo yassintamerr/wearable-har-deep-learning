@@ -1,0 +1,29 @@
+dataset: uci_har
+data_root: data/raw
+cache_root: data/processed
+sampling_rate_hz: 50
+window_samples: 128
+window_seconds: 2.56
+overlap: 0.5
+channels:
+  - body_acc_x
+  - body_acc_y
+  - body_acc_z
+  - body_gyro_x
+  - body_gyro_y
+  - body_gyro_z
+  - total_acc_x
+  - total_acc_y
+  - total_acc_z
+validation_fraction_by_subject: 0.2
+data_seed: 42
+batch_size: 128
+model:
+  name: cnn
+  dropout: 0.3
+training:
+  epochs: 100
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  early_stopping_patience: 12
+  use_class_weights: false

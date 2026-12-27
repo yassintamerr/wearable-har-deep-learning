@@ -1,0 +1,40 @@
+dataset: pamap2
+data_root: data/raw/pamap2
+cache_root: data/processed
+sampling_rate_hz: 100
+window_samples: 256
+stride_samples: 128
+window_seconds: 2.56
+channels:
+  - hand_acc16_x
+  - hand_acc16_y
+  - hand_acc16_z
+  - hand_gyro_x
+  - hand_gyro_y
+  - hand_gyro_z
+  - chest_acc16_x
+  - chest_acc16_y
+  - chest_acc16_z
+  - chest_gyro_x
+  - chest_gyro_y
+  - chest_gyro_z
+  - ankle_acc16_x
+  - ankle_acc16_y
+  - ankle_acc16_z
+  - ankle_gyro_x
+  - ankle_gyro_y
+  - ankle_gyro_z
+activities: [Lying, Sitting, Standing, Walking, Running, Cycling, NordicWalking, AscendingStairs, DescendingStairs, VacuumCleaning, Ironing, RopeJumping]
+validation_fraction_by_subject: 0.11
+test_fraction_by_subject: 0.22
+data_seed: 42
+batch_size: 128
+model:
+  name: cnn
+  dropout: 0.3
+training:
+  epochs: 100
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  early_stopping_patience: 12
+  use_class_weights: true

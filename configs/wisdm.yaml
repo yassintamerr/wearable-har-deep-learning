@@ -1,0 +1,22 @@
+dataset: wisdm
+data_root: data/raw/wisdm
+cache_root: data/processed
+sampling_rate_hz: 20
+window_samples: 51
+stride_samples: 25
+window_seconds: 2.55
+channels: [acc_x, acc_y, acc_z]
+activities: [Downstairs, Jogging, Sitting, Standing, Upstairs, Walking]
+validation_fraction_by_subject: 0.2
+test_fraction_by_subject: 0.2
+data_seed: 42
+batch_size: 128
+model:
+  name: cnn
+  dropout: 0.3
+training:
+  epochs: 100
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  early_stopping_patience: 12
+  use_class_weights: true
